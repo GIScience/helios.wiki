@@ -2,7 +2,7 @@ In this this howto, you will learn how to build HELIOS using Eclipse, Maven and 
 
 ## About Maven
 
-Maven is a so called "build tool" - a program that helps you to organize and automatize the build process  of another program (generate a runnable binary from the source code). A great feature of Maven is that it can automatically download and include third-party libraries that your application depends on, completely eliminating the need to do this manually. 
+Maven is a so called "build tool" - a program that helps you to organize and automatize the build process  of another program (generate a runnable binary from the source code). A great feature of Maven is that it can automatically download and include third-party libraries that your application depends on, eliminating the need to do this manually. 
 
 ## Step 1: Set up a Maven project with Eclipse
 
@@ -30,7 +30,7 @@ If the list contains *another* (especially an *older*) JRE System library, selec
 
 ## Step 4: Add dependencies that are not managed by Maven
 
-Unfortunately, not all dependencies of HELIOS can be automatically added by Maven due to a problem that is not yet understood. The Lemur library, represented by the file "lemur-1.8.1.jar" that resides in the "lib" folder, must currently be added manually. Click the "Add JARs" button and navigate to the "lib" folder. Select "lemur-1.8.1.jar" and click "OK". Your dialog window should now look like Figure 2. Again, don't close the window yet ;).
+Unfortunately, not all dependencies of HELIOS can currently be automatically added by Maven due to a problem that is not yet understood. The Lemur library, represented by the file "lemur-1.8.1.jar" that resides in the "lib" folder, must currently be added manually. Click the "Add JARs" button and navigate to the "lib" folder. Select "lemur-1.8.1.jar" and click "OK". Your dialog window should now look like Figure 2. Again, don't close the window yet ;).
 
 ![The Eclipse project settings dialog](https://raw.githubusercontent.com/GIScience/helios/master/wiki-resources/images/build_helios_with_eclipse_and_maven/java_build_path_window.png)
 

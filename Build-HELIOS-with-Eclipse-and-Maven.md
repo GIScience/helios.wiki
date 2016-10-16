@@ -13,6 +13,7 @@ Start by setting up a new Maven project in Eclipse. To do so, click "File" -> "N
 NOTE: It is required that you delete at least the "src" folder, since it contains a template source code file that will conflict with the HELIOS source code if you don't remove it. The "target" folder and "pom.xml" file can remain and simply be overwritten in the next step.
 
 ![Figure 1: Create a new Maven project](https://raw.githubusercontent.com/GIScience/helios/master/wiki-resources/images/build_helios_with_eclipse_and_maven/create_maven_project.png)
+
 Figure 1: Create a new Maven Project
 
 ## Step 2: Add files from GitHub

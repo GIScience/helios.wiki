@@ -12,6 +12,8 @@ Start by setting up a new Maven project in Eclipse. To do so, click "File" -> "N
 
 NOTE: It is required that you delete at least the "src" folder, since it contains a template source code file that will conflict with the HELIOS source code if you don't remove it. The "target" folder and "pom.xml" file can remain and simply be overwritten in the next step.
 
+![Figure 1: Create a new Maven project](https://raw.githubusercontent.com/GIScience/helios/master/wiki-resources/images/build_helios_with_eclipse_and_maven/create_maven_project.png)
+
 ## Step 2: Add files from GitHub
 
 Clone the HELIOS GitHub repository to a separate folder on your hard disk. After the clone is complete, you should find at least four folders ("assets", "data", "lib" and "src") and two files ("pom.xml" and "style.groovy") in the destination directory. The directory might contain additional files, but these are not required to set up the project (as of the time of this writing, 2016-10-16).

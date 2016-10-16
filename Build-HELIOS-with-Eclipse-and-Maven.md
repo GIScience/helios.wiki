@@ -50,9 +50,12 @@ Your project is now ready to build and run. Right-click the project root element
 
 ![Select application type dialog](https://raw.githubusercontent.com/GIScience/helios/master/wiki-resources/images/build_helios_with_eclipse_and_maven/select_application_type.png)
 
-Select "LidarSim - de.uni_hd.giscience.helios" and click "OK". If everything went right, HELIOS should now be built and started, and you will see the JMonkey Engine Start-Up dialog after a few seconds (Figure 5). Good luck!
+Select "LidarSim - de.uni_hd.giscience.helios" and click "OK". If everything went right, HELIOS should now be built and started, and you will see the JMonkey Engine Start-Up dialog after a few seconds (Figure 5).
 
 ![The JMonkeyEngine startup dialog](https://raw.githubusercontent.com/GIScience/helios/master/wiki-resources/images/build_helios_with_eclipse_and_maven/helios_startup.png)
 
 Figure 5: The JMonkeyEngine startup dialog
 
+Select your desired screen resolution and click "Continue" to start the interactive 3D interface of HELIOS.
+
+Good luck!

@@ -22,7 +22,7 @@ Select the "assets", "data", "lib" and "src" folders and the "pom.xml" and "styl
 
 ## Step 3: Check if the correct JRE System Library is included
 
-Right-click on the project root entry ("helios") in the "Package Explorer" view and select "Properties" from the context menu (last entry). This will open the project's configuration dialog window.
+Go back to Eclipse and right-click on the project root entry ("helios") in the "Package Explorer" view. Select "Properties" from the context menu (last entry). This will open the project's configuration dialog window.
 
 Select "Java Build Path" from the left side bar and then click on the "Libraries" tab at the top of the main area. If the list in the center of the dialog already contains an entry labeled "JRE System Library [java-8-openjdk-amd64]" or something similar that indicates Java Version "8" or "1.8", you are fine ("Java 8" and "Java 1.8" are actually the same thing - confusing, but true). 
 

@@ -86,3 +86,9 @@ After clicking ‘Continue’, the HELIOS graphical user interface (GUI) should 
 
 Figure 4: HELIOS GUI with the control element bar left and the virtual scene and scanning animation filling the rest of the window
 
+## Navigation
+
+You can turn the scene by clicking and holding the left or right mouse key and dragging the mouse in any direction. The scanning device will always be in the center of the window. Turning the mouse wheel will zoom in or out.
+
+For more ways of navigating through a scene see the comprehensive [manual](https://github.com/GIScience/helios/wiki/HELIOS-manual).
+

@@ -80,6 +80,8 @@ Figure 2: Starting a demo scan simulation in a command line window
 
 After pressing Enter, HELIOS will load the objects (and some information about it will be printed in the command line window). If ready to go, the size and resolution of the HELIOS window has to be chosen (Figure 3).
 
+![The JMonkeyEngine startup dialog](https://raw.githubusercontent.com/GIScience/helios/master/wiki-resources/images/build_helios_with_eclipse_and_maven/helios_startup.png)
+
 Figure 3: Choosing windows size and resolution at HELIOS start
 
 After clicking ‘Continue’, the HELIOS graphical user interface (GUI) should appear (Figure 4):

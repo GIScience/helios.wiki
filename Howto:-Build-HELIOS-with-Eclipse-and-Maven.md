@@ -12,6 +12,8 @@ This article assumes that you already have the latest versions of the following 
 
 The procedures described in this article were tested by the author running Kubuntu Linux 16.04. However, since all involved pieces of software are Java-based, they should work in the same way on other operating systems like different flavours of Linux or Windows, and probably also Mac OS X.
 
+Instructions for installing Maven on Windows can be found [here](https://www.mkyong.com/maven/how-to-install-maven-in-windows/).
+
 ## About Maven
 
 Maven is a so called "build tool" - a program that helps you to organize and automatize the build process  of another program (generate a runnable binary from the source code). A great feature of Maven is that it can automatically download and include third-party libraries that your application depends on, eliminating the need to do this manually. This is currently the primary reason for why it is recommended to use Maven to build HELIOS.

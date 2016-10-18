@@ -15,6 +15,8 @@ For installing the JRE, please follow the manual provided on the JRE download si
 
 HELIOS comes with a folder structure which helps in storing and finding these compartments, so it is recommended to work in the provided folder structure (Figure 1).
 
+![Basic folder structure](https://github.com/GIScience/helios/blob/master/wiki-resources/images/QuickStart/fig1_basicFolderStructure.png)
+
 Figure 1: Basic folder structure
 
 HELIOS requires some information about the scanned scene and the scanning devices. Scan simulations comprise
@@ -76,6 +78,8 @@ and start the simulation by hitting the Enter button.
 
 The command line window will look like this (Figure 2):
 
+![Starting a demo scan simulation in a command line window](https://github.com/GIScience/helios/blob/master/wiki-resources/images/QuickStart/fig2_commandLineExample.png)
+
 Figure 2: Starting a demo scan simulation in a command line window
 
 After pressing Enter, HELIOS will load the objects (and some information about it will be printed in the command line window). If ready to go, the size and resolution of the HELIOS window has to be chosen (Figure 3).
@@ -85,6 +89,8 @@ After pressing Enter, HELIOS will load the objects (and some information about i
 Figure 3: Choosing windows size and resolution at HELIOS start
 
 After clicking ‘Continue’, the HELIOS graphical user interface (GUI) should appear (Figure 4):
+
+![HELIOS GUI with the control element bar left and the virtual scene and scanning animation filling the rest of the window](https://github.com/GIScience/helios/blob/master/wiki-resources/images/QuickStart/fig4_GUIExample.png)
 
 Figure 4: HELIOS GUI with the control element bar left and the virtual scene and scanning animation filling the rest of the window
 

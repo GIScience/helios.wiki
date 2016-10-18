@@ -100,3 +100,66 @@ You can turn the scene by clicking and holding the left or right mouse key and d
 
 For more ways of navigating through a scene see the comprehensive [manual](https://github.com/GIScience/helios/wiki/HELIOS-manual).
 
+## Control element bar
+
+Hint: If not all buttons are represented as in Figure 4, you have to change the screen resolution in the respective screen at startup (Figure 3).
+
+<img src="https://github.com/GIScience/helios/blob/master/wiki-resources/images/QuickStart/fig5_controlElementBar.png" width="200">
+
+Figure 5: Control element bar
+
+1. Save Survey XML: Save survey to XML-file with survey information
+1. Enable Free Camera: Change camera control from chase mode to free mode
+1. Clear Points Buffer: Deletes already scanned (yellow) areas
+1. Exit: Exit simulation, close window
+1. Play: Start Scanning Simulation
+1. Slower: Slow down the speed of scanning
+1. Faster: Fasten the speed of scanning
+1. Back: Go back to last waypoint
+1. Next: Go to next waypoint
+1. Add New: Add new waypoint at favored place with arrow keys
+1. Delete: Delete one waypoint
+1. Move: Move one waypoint to another place with arrow keys
+1. Auto-Ground: adjust the scan position to the ground level
+1. Edit Scan Field: Edit the extent of the scanners view
+1. Scanner Active: Activate or deactivate scanning process
+1. Head Rot (deg/sec): change the scanner’s head rotation with double click
+1. Pulse Freq. (Hz): change the scanner’s pulse frequency with double click
+1. Scan Freq. (Hz): change the scanning frequency with double click
+1. Scan Angle: change the scanning angle with double click
+1. Apply: operate given settings
+
+## Adding/moving scan positions
+
+To add a new scan position, click the “Add New”-button in the control element bar. You can move the new scan position with the arrow keys your favored position.
+
+To move an existing scan position, click the “Move”-button in the control element bar. Again, you can move the scan position with the arrow keys to a new position.
+
+You can use the “Auto-Ground”-button to automatically adjust the scan position to the ground level. To move the scan position above the ground, deactivate the “Auto-Ground”-button.
+
+## Changing the scan field extent
+
+The blue circle around the scanning devices in Figure 4 shows the horizontal extent of the scan. To adjust the scanned sector, click on ‘Edit Scan Field’ and increase/decrease the sector size with the up/down button of the keyboard (Figure 6). To turn the sector, use the right/left buttons.
+
+![Adjusted horizontal scan sector extent and orientation](https://github.com/GIScience/helios/blob/master/wiki-resources/images/QuickStart/fig6_adjustScanSector.png)
+
+Figure 6: Adjusted horizontal scan sector extent and orientation
+
+## Running the scan simulation
+
+When satisfied with the scan sector, the scan simulation can be run with ‘Play’.
+
+The simulated point cloud is visualized with yellow points.
+
+The resulting point cloud is stored in
+
+/HELIOS/output/Survey Playback/[name of survey as defined in survey .xml]/[time stamp of simulation start]/points/[number of scan position].xyz,
+
+e.g. /HELIOS/output/Survey Playback/TLS Arbaro/2016-09-28_15-17-52/points/leg000_points.xyz
+
+The simulated point cloud consists of XYZ coordinates, a (so far: dummy) reflectance value of the surface which was illuminated by the laser beam, and the ID of the respective object starting with ‘0’ and corresponding to the order of objects as stored in the scene .xml file (Figure 7).
+
+![Exemplary points as produced by HELIOS](https://github.com/GIScience/helios/blob/master/wiki-resources/images/QuickStart/fig7_outputPointCloud.png)
+
+Figure 7: Exemplary points as produced by HELIOS
+

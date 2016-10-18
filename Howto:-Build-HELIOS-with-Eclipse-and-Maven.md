@@ -71,3 +71,14 @@ Figure 5: The JMonkeyEngine startup dialog
 Select your desired screen resolution and click "Continue" to start the interactive 3D interface of HELIOS.
 
 Good luck!
+
+## Run HELIOS without Eclipse
+Running HELIOS from inside Eclipse is very useful for development, but not so much for "normal" usage, especially by non-developers. In order to pack HELIOS into a runnable .jar file so that it can be used without Eclipse, follow these steps: 
+
+In Eclipse, click "File" -> "Export". A window titled "Export" will pop up. There, select "Java" -> "Runnable JAR file" and click "Next". On the next page, enter the path to save your runnable .jar into the text field labeled "Export destination". Under "Library handling", select "Copy required libraries into a sub-folder next to the generated JAR" (this is important!). Then, click "Finish". After a couple of seconds, the export process should finish with some warnings which are not critical. Just click "OK", and you're done.
+
+To run your new self-contained HELIOS, open a terminal window and navigate to your selected export directory. There, run the following command:
+
+java -jar helios.jar
+
+For optional command line arguments, see the HELIOS user manual.

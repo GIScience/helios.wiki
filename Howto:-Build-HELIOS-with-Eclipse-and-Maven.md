@@ -1,3 +1,4 @@
+## What is this about?
 In this this article, you will learn how to build HELIOS using Eclipse, Maven and the Eclipse Maven plugin m2e. 
 
 

@@ -75,7 +75,7 @@ Good luck!
 ## Run HELIOS without Eclipse
 Running HELIOS from inside Eclipse is very useful for development, but not so much for "normal" usage, especially by non-developers. In order to pack HELIOS into a runnable .jar file so that it can be used without Eclipse, follow these steps: 
 
-In Eclipse, click "File" -> "Export". A window titled "Export" will pop up. There, select "Java" -> "Runnable JAR file" and click "Next". On the next page, enter the path to save your runnable .jar into the text field labeled "Export destination". Under "Library handling", select "Copy required libraries into a sub-folder next to the generated JAR" (this is important!). Now, your window should look similar to Figure 6. Then, click "Finish". After a couple of seconds, the export process should finish with some warnings which are not critical. Just click "OK", and you're done.
+In Eclipse, click "File" -> "Export". A window titled "Export" will pop up. There, select "Java" -> "Runnable JAR file" and click "Next". On the next page, enter the path to save your runnable .jar into the text field labeled "Export destination". Under "Library handling", select "Copy required libraries into a sub-folder next to the generated JAR" (this is important!). Now, your window should look similar to Figure 6. Click "Finish". After a couple of seconds, the export process should finish with some warnings which are not critical. Just click "OK", and you're done.
 
 ![Runnable JAR export settings](https://raw.githubusercontent.com/GIScience/helios/master/wiki-resources/images/build_helios_with_eclipse_and_maven/export_to_runnable_jar.png)
 

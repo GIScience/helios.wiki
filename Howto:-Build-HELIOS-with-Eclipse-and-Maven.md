@@ -1,4 +1,15 @@
-In this this article, you will learn how to build HELIOS using Eclipse, Maven and the Eclipse Maven plugin m2e. It assumes that you already have the latest versions of Eclipse, Maven and the m2e plugin installed on your computer. 
+In this this article, you will learn how to build HELIOS using Eclipse, Maven and the Eclipse Maven plugin m2e. 
+
+
+## Prerequisites
+This article assumes that you already have the latest versions of the following software packages installed on your computer:
+
+* Eclipse IDE for Java developers (i.e. including the Java Development Tools)
+* Oracle Java SE Development Kit 8 (alternatively: OpenJDK 8)
+* Maven 
+* The m2e Maven plugin for Eclipse
+
+The procedures described in this article were tested by the author running Kubuntu Linux 16.04. However, since all involved pieces of software are Java-based, they should work in the same way on other operating systems like different flavours of Linux or Windows, and probably also Mac OS X.
 
 ## About Maven
 

@@ -9,8 +9,8 @@ This article assumes that you already have the latest versions of the following 
 
 * [Eclipse IDE for Java Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon1a)   (i.e. including the Java Development Tools)
 * [Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)  (alternatively: OpenJDK 8)
-* [https://maven.apache.org/](Maven)
-* [http://www.eclipse.org/m2e/](The m2e Maven plugin for Eclipse)
+* [Maven](https://maven.apache.org/)
+* [The m2e Maven plugin for Eclipse](http://www.eclipse.org/m2e/)
 
 The procedures described in this article were tested by the author running Kubuntu Linux 16.04. However, since all involved pieces of software are Java-based, they should work in the same way on other operating systems like different flavours of Linux or Windows, and probably also Mac OS X.
 

@@ -5,8 +5,6 @@ In this this article, you will learn how to build HELIOS using Eclipse, Maven an
 ## Prerequisites
 This article assumes that you already have the latest versions of the following software packages installed on your computer:
 
-
-
 * [Eclipse IDE for Java Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon1a)   (i.e. including the Java Development Tools)
 * [Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)  (alternatively: OpenJDK 8)
 * [Maven](https://maven.apache.org/)
@@ -16,7 +14,7 @@ The procedures described in this article were tested by the author running Kubun
 
 ## About Maven
 
-Maven is a so called "build tool" - a program that helps you to organize and automatize the build process  of another program (generate a runnable binary from the source code). A great feature of Maven is that it can automatically download and include third-party libraries that your application depends on, eliminating the need to do this manually. 
+Maven is a so called "build tool" - a program that helps you to organize and automatize the build process  of another program (generate a runnable binary from the source code). A great feature of Maven is that it can automatically download and include third-party libraries that your application depends on, eliminating the need to do this manually. This is currently the primary reason for why it is recommended to use Maven to build HELIOS.
 
 ## Step 1: Set up a Maven project with Eclipse
 

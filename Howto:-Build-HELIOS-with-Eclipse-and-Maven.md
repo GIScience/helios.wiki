@@ -83,6 +83,7 @@ Figure 6: Runnable JAR export settings
 
 To run your new self-contained HELIOS, open a terminal window and navigate to your selected export directory. There, run the following command:
 
-java -jar helios.jar
+    java -jar helios.jar
 
-For optional command line arguments, see the HELIOS user manual.
+See also the [HELIOS quick start guide](https://github.com/GIScience/helios/wiki/HELIOS-quick-start-guide) for a fast start and first insights or the comprehensive [HELIOS user manual](https://github.com/GIScience/helios/wiki/HELIOS-manual) for more features and detailed information.
+

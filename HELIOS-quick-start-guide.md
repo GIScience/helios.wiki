@@ -1,6 +1,8 @@
 ## What is this about?
 This section intends to give a first short introduction to quickly running HELIOS on your computer.
 
+For more features and detailed information, visit the comprehensive [HELIOS user manual](https://github.com/GIScience/helios/wiki/HELIOS-manual).
+
 
 ## Setting up your computer
 For running HELIOS, you need

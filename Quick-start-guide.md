@@ -1,7 +1,7 @@
 ## What is this about?
 This section intends to give a first short introduction to quickly running HELIOS on your computer.
 
-For more features and detailed information, visit the comprehensive [HELIOS user manual](https://github.com/GIScience/helios/wiki/HELIOS-manual).
+For more features and detailed information, visit the comprehensive [HELIOS user manual](https://github.com/GIScience/helios/wiki/Manual).
 
 
 ## Setting up your computer
@@ -100,7 +100,7 @@ Figure 4: HELIOS GUI with the control element bar left and the virtual scene and
 
 You can turn the scene by clicking and holding the left or right mouse key and dragging the mouse in any direction. The scanning device will always be in the center of the window. Turning the mouse wheel will zoom in or out.
 
-For more ways of navigating through a scene see the comprehensive [manual](https://github.com/GIScience/helios/wiki/HELIOS-manual).
+For more ways of navigating through a scene see the comprehensive [manual](https://github.com/GIScience/helios/wiki/Manual).
 
 ## Control element bar
 

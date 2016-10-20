@@ -1,0 +1,1 @@
+HELIOS is published under the GNU General Public License - see [LICENSE.md](https://github.com/GIScience/helios/blob/master/LICENSE.md).

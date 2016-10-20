@@ -78,7 +78,7 @@ and start the simulation by hitting the Enter button.
 
     java -jar helios.jar data/surveys/demo/tls_arbaro_demo.xml
 
-The command line window will look like this (Figure 2):
+The command line window will look something like this (Figure 2):
 
 ![Starting a demo scan simulation in a command line window](https://github.com/GIScience/helios/blob/master/wiki-resources/images/QuickStart/fig2_commandLineExample.png)
 

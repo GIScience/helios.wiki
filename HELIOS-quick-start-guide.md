@@ -76,7 +76,7 @@ and start the simulation by hitting the Enter button.
 
 <survey-file> is the absolute or relative path to a .xml survey file, for example:
 
-    java -jar helios.jar data/surveys/tls_arbaro.xml
+    java -jar helios.jar data/surveys/demo/tls_arbaro_demo.xml
 
 The command line window will look like this (Figure 2):
 

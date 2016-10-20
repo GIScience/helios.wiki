@@ -85,5 +85,5 @@ To run your new self-contained HELIOS, open a terminal window and navigate to yo
 
     java -jar helios.jar
 
-See also the [HELIOS quick start guide](https://github.com/GIScience/helios/wiki/HELIOS-quick-start-guide) for a fast start and first insights or the comprehensive [HELIOS user manual](https://github.com/GIScience/helios/wiki/HELIOS-manual) for more features and detailed information.
+See also the [HELIOS quick start guide](https://github.com/GIScience/helios/wiki/Quick-start-guide) for a fast start and first insights or the comprehensive [HELIOS user manual](https://github.com/GIScience/helios/wiki/Manual) for more features and detailed information.
 

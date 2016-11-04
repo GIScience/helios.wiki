@@ -33,20 +33,19 @@ To define an own scanner, several characteristics of the scanner has to be state
 Example for a .xml scanner definition:
 
     <!-- ##### BEGIN RIEGL VZ-1000 ##### -->
-    <scanner 	id 				= "riegl_vz1000"
-    		accuracy_m			= "0.005"
-    		beamDivergence_rad 		= "0.0003"
-    		headRotatePerSecMax_deg		= "60"
-    		name              		= "RIEGL VZ-1000"
-    		optics            		= "rotating"
-    		pulseFreqs_Hz			= "70000,300000"
-    		pulseLength_ns     		= "4"
-    		rangeMin_m			= "2.5"
-    		scanAngleMax_deg   		= "123"
-    		scanAngleEffectiveMax_deg  	= "50"
-    		scanFreqMin_Hz			= "3"
-    		scanFreqMax_Hz			= "120"
-    		visModel			= "scanners/vz400/vz400.obj"
+    <scanner 	id 							= "riegl_vz1000"
+    			accuracy_m					= "0.005"
+    		 	beamDivergence_rad 			= "0.0003"
+    		 	headRotatePerSecMax_deg		= "60"
+    			name              			= "RIEGL VZ-1000"
+    			optics            			= "rotating"
+    			pulseFreqs_Hz				= "70000,300000"
+    			pulseLength_ns     			= "4"
+    			rangeMin_m					= "2.5"
+    			scanAngleMax_deg   			= "123"
+    			scanAngleEffectiveMax_deg   = "50"
+    			scanFreqMin_Hz				= "3"
+    			scanFreqMax_Hz				= "120"
+    			visModel					= "scanners/vz400/vz400.obj"
     />
     <!-- ##### END RIEGL VZ-1000 ##### -->
-

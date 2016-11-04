@@ -8,7 +8,7 @@ To start a simulation in batch mode, type
 
 and start the simulation by hitting the Enter button.
 
-<survey-file> is the absolute or relative path to a .xml survey file, for example:
+\<survey-file\> is the absolute or relative path to a .xml survey file, for example:
 
     java -jar helios.jar data/surveys/demo/tls_arbaro_demo.xml headless
 

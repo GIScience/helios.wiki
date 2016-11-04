@@ -55,7 +55,7 @@ A very basic Python script for generating a combined survey and scene .xml can b
 
 ## Defining horizontal and vertical angular scan resolution
 
-Horizontal and vertical scan resolution are defined in the [survey .xml file](https://github.com/GIScience/helios/wiki/Manual/_edit#defining-own-surveys). The resolutions can be derived as follows:
+Horizontal and vertical angular scan resolution (angular distance between neighbour points) are defined in the [survey .xml file](https://github.com/GIScience/helios/wiki/Manual/_edit#defining-own-surveys). The resolutions can be derived as follows:
 
 
 _**horizontal resolution** = headRotatePerSec_deg / scanFreq_hz_

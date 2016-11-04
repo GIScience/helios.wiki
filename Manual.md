@@ -1,3 +1,9 @@
+## What is this about?
+This section contains detailed information about how to work with HELIOS and how to tweak it.
+
+For getting information about how to quickly run HELIOS for first tests, see the [HELIOS Quick start guide](https://github.com/GIScience/helios/wiki/Quick-start-guide).
+
+
 ## Batch mode (no visualization)
 
 HELIOS simulations can be run without starting the GUI (e.g. for batch processing).

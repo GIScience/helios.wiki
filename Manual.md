@@ -75,17 +75,9 @@ with
 * pulseFreq_hz = pulse frequency [Hz]
 * scanFreq_hz = scan frequency [Hz]
 
+## Defining Custom Scanners
 
-
-
-## Defining own scenes
-
-It is obligatory to provide a ground plane or terrain mesh when defining an own scene .xml. On the ground plane or the terrain mesh, the objects and earthbound platforms are placed.
-
-
-## Defining own scanning devices
-
-To define an own scanner, several characteristics of the scanner has to be stated in a .xml-file. Several scanning devices are pre-defined in file /data/scanners.xml.
+Custom scanners are defined in XML, just like surveys. Several scanners are pre-defined in file /data/scanners.xml.
 
 Example for a .xml scanner definition:
 

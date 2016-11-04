@@ -53,7 +53,7 @@ Exemplary survey .xml file:
 A very basic Python script for generating a combined survey and scene .xml can be found [here](https://github.com/GIScience/helios/tree/master/assets/sceneGenerator_PythonScript).
 
 
-## Defining horizontal and vertical scan resolution
+## Defining horizontal and vertical angular scan resolution
 
 Horizontal and vertical scan resolution are defined in the [survey .xml file](https://github.com/GIScience/helios/wiki/Manual/_edit#defining-own-surveys). The resolutions can be derived as follows:
 

@@ -32,6 +32,13 @@ Control the camera in tracking mode:
 You can use the mouse scroll pad to move close to the scanner (scroll forward) or move away from the scanner (scroll backward).
 
 
+## XML file structure
+
+The following figure aims at providing a general overview to the main HELIOS xml files, their connection and their content:
+
+![HELIOS XML files](https://github.com/GIScience/helios/blob/master/wiki-resources/images/xmlFiles_linksContentOverview.PNG)
+
+
 ## Defining own surveys
 
 In the survey-.xml-file, you need to define the platform, scanner and scene by providing the path to the corresponding .xml-files. The location of different scan positions, the platform, and the scanner settings are also defined in the survey-.xml file.

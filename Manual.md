@@ -43,12 +43,13 @@ The following figure aims at providing a general overview to the main HELIOS xml
 
 In the survey-.xml-file, you need to define the platform, scanner and scene by providing the path to the corresponding .xml-files. The location of different scan positions, the platform, and the scanner settings are also defined in the survey-.xml file.
 
-Exemplary survey .xml file for a **static terrestrial laser scan simulation**:
+Exemplary survey .xml file for a **static terrestrial laser scan simulation** from one scan position (leg):
 
     <?xml version="1.0"?>
     <document>
   
     <survey name="Arbaro Demo" scene="data/scenes/demo/arbaro_demo.xml#arbaro_demo" platform="data/platforms.xml#tripod" scanner="data/scanners_tls.xml#riegl_vz400">
+
     <leg>
     <platformSettings  x="0.8566228596501162" y="25.587345982284987" z="-1.1102230246251565E-16" onGround="true"/>
     <scannerSettings  active="true" pulseFreq_hz="100000" scanAngle_deg="50.0" scanFreq_hz="120" headRotatePerSec_deg="10.0" headRotateStart_deg="128.91550582542592" headRotateStop_deg="223.45354343073828"/>
@@ -57,17 +58,19 @@ Exemplary survey .xml file for a **static terrestrial laser scan simulation**:
     </survey>
     </document>
 
-Exemplary survey .xml file for a **dynamic UAV-borne scan simulation** with two way points which are 200 m above ground:
+Exemplary survey .xml file for a **dynamic UAV-borne scan simulation** with two way points (legs) which are 200 m above ground:
 
 
     <?xml version="1.0"?>
     <document>
+
     <survey defaultScannerSettings="profile1" name="TLS Arbaro" scene="Scene4" platform="data/platforms.xml#quadcopter" scanner="data/scanners_als.xml#riegl_vux-1uav">
-    	
+
     <leg>
     <platformSettings  x="71.6" y="145" z="200.0" onGround="false"/>
     <scannerSettings  active="true" pulseFreq_hz="100000" scanAngle_deg="50.0" scanFreq_hz="120" headRotatePerSec_deg="10.0" headRotateStart_deg="0.0" 			headRotateStop_deg="0.0"/>
     </leg>
+
     <leg>
     <platformSettings  x="116" y="195" z="200.0" onGround="false"/>
     <scannerSettings  active="true" pulseFreq_hz="100000" scanAngle_deg="50.0" scanFreq_hz="120" headRotatePerSec_deg="10.0" headRotateStart_deg="0.0" 			headRotateStop_deg="0.0"/>

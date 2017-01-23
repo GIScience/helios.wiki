@@ -78,7 +78,11 @@ and start the simulation by hitting the Enter button.
 
     java -jar helios.jar data/surveys/demo/tls_arbaro_demo.xml
 
-_Please note that you can boost the performance of the simulation by tweaking Java parameters such as -Xms (for increasing the maximum used memory) - check the web for more information._
+_Please note that you can boost the performance of the simulation by tweaking Java parameters. For example, to assign 5GB RAM for HELIOS, the following command works:_
+
+    java -Xmx5g -jar helios.jar data/surveys/demo/tls_arbaro_demo.xml
+
+_Check the web for more information on further Java parameters._
 
 The command line window will look something like this (Figure 2):
 

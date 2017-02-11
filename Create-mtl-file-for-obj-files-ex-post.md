@@ -1,8 +1,10 @@
 To include reflectance values of different surfaces and to obtain data from full waveform HELIOS at all, an obj wavefront mesh model must be accompanied by a mtl (material) file.
 
-In case no mtl file was created with the obj file, in the following you can find a work-around to re-construct a appropriate mtl file.
+In case no mtl file was created with the obj file, in the following you can find a work-around to re-construct an appropriate mtl file.
 
 The work-around may be not very elegant, but the result works. The steps were necessary at the time of writing this wiki entry to provide HELIOS with appropriately formatted obj and mtl files.
+
+Be aware that after the steps, you will have a mtl file and reflectance values, but it is assigned to all faces of your mesh.
 
 The steps are:
 

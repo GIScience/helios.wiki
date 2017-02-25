@@ -14,7 +14,7 @@ The steps are:
 * Don't change anything, only export the obj file again, using the obj exporter settings shown in the following screenshot:
 
 
-![Blender .obj export settings for HELIOS scene parts](https://github.com/GIScience/helios/blob/master/wiki-resources/images/blender-helios.png)
+![Blender .obj export settings for HELIOS scene parts](https://github.com/GIScience/helios/blob/master/wiki-resources/images/blender_helios.png)
 
 
 * Blender will create a mtl file which is linked to the obj file

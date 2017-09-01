@@ -103,8 +103,8 @@ _**vertical resolution** = scanAngle_deg x scanFreq_hz / pulseFreq_hz_
 
 with
 * scanAngle_deg = absolute scan angle [deg]
-* pulseFreq_hz = pulse frequency [Hz]
-* scanFreq_hz = scan frequency [Hz]
+* pulseFreq_hz = pulse frequency [Hz] = [number of laser pulses per time unit](https://github.com/GIScience/helios/issues/8)
+* scanFreq_hz = scan frequency [Hz] = [number of scan lines (i.e. repetitions of the beam deflector's movement pattern) per time unit](https://github.com/GIScience/helios/issues/8)
 
 ## Defining Custom Scanners
 

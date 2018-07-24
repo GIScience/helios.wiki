@@ -85,26 +85,40 @@ A very basic Python script for generating a combined survey and scene .xml can b
 
 
 ## Defining horizontal and vertical angular scan resolution
+Horizontal and vertical angular scan resolutions control the point spacing and are defined in the [survey.xml](https://github.com/GIScience/helios/wiki/Manual/#defining-own-surveys) file. 
 
-Horizontal and vertical angular scan resolution (angular distance between subsequent laser pulses) are defined in the [survey .xml file](https://github.com/GIScience/helios/wiki/Manual/_edit#defining-own-surveys). The resolutions can be derived as follows:
+### Vertical resolution
+Formula: 2 x `scanAngle_deg` x `scanFreq_hz` / `pulseFreq_hz`
+
+With
+* `scanAngle_deg`: half of the FOV in degrees 
+* `scanFreq_hz`: number of scan lines per second in hertz 
+* `pulseFreq_hz`: number of laser pulses per second in hertz
+
+Example for a Riegl VZ400: 2 x 40º x 50Hz / 100000Hz = 0.04º
+
+### Horizontal resolution
+Formula: `headRotatePerSec_deg` / `scanFreq_hz`
+
+With
+* `headRotatePerSec_deg`: rotation of the platform in degrees per second
+* `scanFreq_hz`: number of scan lines per second in hertz 
+
+Example for a Riegl VZ400: 2º/s / 50Hz = 0.04º
 
 
-_**horizontal resolution** = headRotatePerSec_deg / scanFreq_hz_
+### Point spacing
+ Formula: **Point spacing = distance [m] x tan(angular resolution [deg])**
 
-with
-* headRotatePerSec_deg = head rotation [deg/sec]
-* scanFreq_hz = scan frequency [Hz]
+* Example for TLS:  
+Scanning a wall at 50 meters with  vertical and horizontal angular resolutions of 0.04º and 0.02º respectively:  
+Vertical point spacing = 50m x tan(0.04º) = 0.0349 m  
+Horizontal point spacing = 50m x tan(0.02º) = 0.0174 m
 
-
-
-_**vertical resolution** = scanAngle_deg / ( pulseFreq_hz / scanFreq_hz )_ or
-
-_**vertical resolution** = scanAngle_deg x scanFreq_hz / pulseFreq_hz_
-
-with
-* scanAngle_deg = absolute scan angle [deg]
-* pulseFreq_hz = pulse frequency [Hz] = [number of laser pulses per time unit](https://github.com/GIScience/helios/issues/8)
-* scanFreq_hz = scan frequency [Hz] = [number of scan lines (i.e. repetitions of the beam deflector's movement pattern) per time unit](https://github.com/GIScience/helios/issues/8)
+* Example for ALS:  
+Scanning flat ground at 955 meters at 100 m/s of velocity with 200Hz of scan rate with vertical angular resolution of 0.03º:  
+Vertical point spacing = 955m x tan(0.03º) = 0.5 m (also kown as _across track_ spacing)  
+Horizontal point spacing = 100m/s / 200Hz = 0.5 m  (also kown as _along track_ spacing)  
 
 ## Defining Custom Scanners
 

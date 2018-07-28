@@ -144,7 +144,26 @@ Example for a .xml scanner definition:
     />
     <!-- ##### END RIEGL VZ-1000 ##### -->
 
-## Intensity
+## Intensity modeling
+
+The intensity values are calculated using the well-kown laser radar equation.
+
+Currently, for its calculation HELIOS takes into account the following factors:
+
+Factor | Description | Provided by | Default
+--- | --- | ---  | --- 
+Transmitted energy | Transmitted optical power	(watts)	| HELIOS | -
+Aperture size | Receiver aperture diameter (meters) | User | 0.15 m	 
+Atmosphere transmission	| Energy passed through aerial particles (dimensionless) | HELIOS | -
+System transmission | Energy passed after system inefficiency (dimensionless) | User | 0.99
+Beam divergence	| Increase of the beam diameter (radians) | User |0.0003 rad	
+Range | Distance to the target (meters) | HELIOS |	-	
+Angle of incidence | Angle of incidence to the target (radians) | HELIOS | -
+Area | Area of the target intercepting the beam (square meters) | HELIOS | -
+Reflectance | Reflectance of the target surface	| User or ASTER |50	 
+Specularity | Specularity of the target surface | User | 0					
+
+
 ### Setting the material reflectance from the spectral library
 
 The reflectance values of several materials can be retrieved from the [ECOSTRESS](https://speclib.jpl.nasa.gov/) spectral library (formally ASTER spectral library) instead of setting them by hand. For each material, this library provides a file specifying its reflectance for different wavelengths in range [0, 100]. HELIOS includes a small set of these spectras in the *assets/spectra* folder, such as asphalt, grass, wood or gray and red shingles. More spectras can be downloaded from [here](https://speclib.jpl.nasa.gov/download). In the material file (.mtl) of the desired object it is needed to add ``helios_spectra`` followed by the name of the spectra file e.g ``helios_spectra grass``.  Now HELIOS will select the appropriate reflectance for the material given the wavelength of the laser. If the selected wavelength is not specified in the library (as they are discrete values) the reflectance will be interpolated. If no spectra is specified in the .mtl, the reflectance will be set as 50 by default and a warning will be displayed.

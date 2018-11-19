@@ -7,7 +7,7 @@ For more features and detailed information, visit the comprehensive [HELIOS user
 ## Setting up your computer
 For running HELIOS, you need
 
-* Compiled HELIOS (see '[HowTo: Build HELIOS with Eclipse and Maven](https://github.com/GIScience/helios/wiki/Howto:-Build-HELIOS-with-Eclipse-and-Maven)') or precompiled test binaries (see subfolders in [demo versions](https://github.com/GIScience/helios/tree/master/precompiled_demo))
+* Compiled HELIOS (see '[HowTo: Build HELIOS with Eclipse and Maven](https://github.com/GIScience/helios/wiki/Howto:-Build-HELIOS-with-Eclipse-and-Maven)') or [precompiled test binaries](https://heibox.uni-heidelberg.de/f/06bb612921/?raw=1)
 * The latest version (1.8 or higher) of the Oracle® Java™ runtime environment ([JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)) standard edition
 * An OpenGL-enabled graphics processing unit
 

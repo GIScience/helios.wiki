@@ -115,8 +115,8 @@ Vertical point spacing = 50m x tan(0.04º) = 0.0349 m
 Horizontal point spacing = 50m x tan(0.02º) = 0.0174 m
 
 * Example for ALS:  
-Scanning flat ground at 650 meters at 60 m/s of velocity with 50Hz of scan rate and FOV of 40º:  
-Vertical point spacing = (2 x 650m x tan(40/2)) / (100000 / 60) = 0.28 m (also kown as _across track_ spacing)*  
+Scanning flat ground at 650 meters at 60 m/s of speed with 60Hz of scan rate and FOV of 40º:  
+Vertical point spacing = (2 x 650m x tan(40º/2)) / (100000Hz / 60Hz) = 0.28 m (also kown as _across track_ spacing)*  
 Horizontal point spacing = 60m/s / 60Hz = 1.0 m  (also kown as _along track_ spacing)  
 *_In the case of a Z-shaped scan (e.g. oscilating mirror) it should be multiplied by 2 because of the current scan line definition_  
 ## Defining Custom Scanners

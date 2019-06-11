@@ -77,7 +77,7 @@ Exemplary survey .xml file for a **dynamic UAV-borne scan simulation** with two 
     </leg>
     
     </survey>
-    </document)
+    </document>
 
 
 

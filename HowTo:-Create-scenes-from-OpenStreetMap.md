@@ -7,6 +7,8 @@
 * Select _Export_ (blue button below the region's coordinates)
 * A file named _map.osm_ will be downloaded in your computer
 
+[[images/osm.png]]
+
 ## 2. Converting OSM data into a 3D model
 
 * Go to [osm2world.org](http://osm2world.org/) and download the latest build  

@@ -20,7 +20,7 @@ Alternatively, use the following command:
 This will generate the 3D model files _map.obj_ and _map.obj.mtl_
 
 ### 2.1. (Optional) Adding terrain elevation
-Note that OSM data lacks elevation data, so that the generated terrain will be flat. However, it is possible to use elevation data from the Shuttle Radar Topography Mission (SRTM) (see [wiki.openstreetmap.org/wiki/SRTM](https://wiki.openstreetmap.org/wiki/SRTM)). The process if as follows:
+Note that OSM data lacks elevation data, so that the generated terrain will be flat. However, it is possible to use elevation data from the Shuttle Radar Topography Mission (SRTM) (see [wiki.openstreetmap.org/wiki/SRTM](https://wiki.openstreetmap.org/wiki/SRTM)). The process is as follows:
    
 * Create a OSM2World configuration file name _config.properties_ with the following content:   
 ```srtmDir = SRTM```

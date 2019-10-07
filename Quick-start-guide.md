@@ -159,18 +159,24 @@ When satisfied with the scan sector, the scan simulation can be run with ‘Play
 
 The simulated point cloud is visualized with yellow points.
 
-The resulting point cloud is stored in
+The resulting point cloud is stored in <br>
+/HELIOS/output/Survey Playback/[name of survey as defined in survey .xml]/[time stamp of simulation start]/points/[number of scan position].xyz, <br>
+_e.g. /HELIOS/output/Survey Playback/TLS Arbaro/2016-09-28_15-17-52/points/leg000_points.xyz_
 
-/HELIOS/output/Survey Playback/[name of survey as defined in survey .xml]/[time stamp of simulation start]/points/[number of scan position].xyz,
-
-e.g. /HELIOS/output/Survey Playback/TLS Arbaro/2016-09-28_15-17-52/points/leg000_points.xyz
-
+## Output point cloud
 The simulated point cloud consists of XYZ coordinates and full-waveform attributes in the following format (following the LAS 1.4 standard):
- XYZ Intensity ECHO_WIDTH RN NOR FWF_ID OBJ_ID CLASS
+
+    XYZ Intensity ECHO_WIDTH RN NOR FWF_ID OBJ_ID CLASS
+
 see [FWF.md](https://github.com/GIScience/helios/blob/master/FWF.md#output-point-format) for details.
-CLASS is the ID of the respective object in the scene starting with ‘0’ and corresponding to the order of objects as stored in the scene .xml file (Figure 7).
+CLASS is the ID of the respective object in the scene starting with ‘0’ and corresponding to the order of objects as stored in the scene .xml file.
 
-![Exemplary points as produced by HELIOS](https://github.com/GIScience/helios/blob/master/wiki-resources/images/QuickStart/fig7_outputPointCloud.png)
-
-Figure 7: Exemplary points as produced by HELIOS
-
+Example output:<br>
+    -16.480 -9.611 0.001 9808.5111 1.1461 1 1 24440 0 0 <br>
+    -16.637 -9.611 0.002 9787.4688 1.1461 1 1 24439 0 0 <br>
+    -16.793 -9.612 0.001 9766.2739 1.1462 1 1 24438 0 0 <br>
+    -16.949 -9.612 0.003 9744.9274 1.1462 1 1 24437 0 0 <br>
+    -17.261 -9.613 0.007 9701.7837 1.1463 1 1 24435 0 0 <br>
+    -17.420 -9.614 -0.001 9679.9885 1.1463 1 1 24434 0 0 <br>
+    -22.051 -9.631 -0.008 8988.1607 1.1471 1 1 24405 0 0 <br>
+    -16.169 -9.609 0.001 9850.1339 1.1461 1 1 24442 0 0 <br>

@@ -165,7 +165,10 @@ The resulting point cloud is stored in
 
 e.g. /HELIOS/output/Survey Playback/TLS Arbaro/2016-09-28_15-17-52/points/leg000_points.xyz
 
-The simulated point cloud consists of XYZ coordinates, a (so far: dummy) reflectance value of the surface which was illuminated by the laser beam, and the ID of the respective object starting with ‘0’ and corresponding to the order of objects as stored in the scene .xml file (Figure 7).
+The simulated point cloud consists of XYZ coordinates and full-waveform attributes in the following format (following the LAS 1.4 standard):
+ XYZ Intensity ECHO_WIDTH RN NOR FWF_ID OBJ_ID CLASS
+see [FWF.md](https://github.com/GIScience/helios/blob/master/FWF.md#output-point-format) for details.
+CLASS is the ID of the respective object in the scene starting with ‘0’ and corresponding to the order of objects as stored in the scene .xml file (Figure 7).
 
 ![Exemplary points as produced by HELIOS](https://github.com/GIScience/helios/blob/master/wiki-resources/images/QuickStart/fig7_outputPointCloud.png)
 

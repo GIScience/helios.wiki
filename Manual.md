@@ -83,6 +83,11 @@ Exemplary survey .xml file for a **dynamic UAV-borne scan simulation** with two 
 
 A very basic Python script for generating a combined survey and scene .xml can be found [here](https://github.com/GIScience/helios/tree/master/assets/sceneGenerator_PythonScript).
 
+## Defining the horizontal and vertical field of view (FOV)
+The horizontal FOV of a scan is set via the parameters `headRotateStart_deg` and `headRotateStop_deg` in the scanner settings of the survey xml. If both are set to "0.0", a full 360° scan is performed.
+The vertical FOV can be controlled via the parameter `scanAngle_deg`, which sets the range of the field of view from -scanAngle_deg to +scanAngle_deg. If the upper and lower angle range should be tweaked more flexibly, the parameters `verticalAngleMin_deg` and `verticalAngleMax_deg` can be added to the scanner settings.
+
+![FOV parameters in scanner settings](https://github.com/GIScience/helios/blob/master/wiki-resources/images/scanner_settings_field_of_view.png)
 
 ## Defining horizontal and vertical angular scan resolution
 Horizontal and vertical angular scan resolutions control the point spacing and are defined in the [survey.xml](https://github.com/GIScience/helios/wiki/Manual/#defining-own-surveys) file. 

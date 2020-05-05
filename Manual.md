@@ -86,6 +86,7 @@ A very basic Python script for generating a combined survey and scene .xml can b
 ## Defining the horizontal and vertical field of view (FOV)
 The horizontal FOV of a scan is set via the parameters `headRotateStart_deg` and `headRotateStop_deg` in the scanner settings of the survey xml. If both are set to "0.0", a full 360° scan is performed.
 The vertical FOV can be controlled via the parameter `scanAngle_deg`, which sets the range of the field of view from -scanAngle_deg to +scanAngle_deg. If the upper and lower angle range should be set independently, the parameters `verticalAngleMin_deg` and `verticalAngleMax_deg` can be added to the scanner settings. We suggest to use the +/-range for ALS surveys, and setting the minimum and maximum vertical angles for TLS surveys.
+_**Note**: The parameter for min and max angles is currently only available in the developer branch._
 
 ![FOV parameters in scanner settings](https://github.com/GIScience/helios/blob/master/wiki-resources/images/scanner_settings_field_of_view.png)
 

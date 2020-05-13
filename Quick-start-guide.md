@@ -169,7 +169,7 @@ The simulated point cloud consists of XYZ coordinates and full-waveform attribut
     XYZ Intensity ECHO_WIDTH RN NOR FWF_ID OBJ_ID CLASS
 
 see [FWF.md](https://github.com/GIScience/helios/blob/master/FWF.md#output-point-format) for details.
-CLASS is the ID of the respective object in the scene starting with ‘0’ and corresponding to the order of objects as stored in the scene .xml file.
+OBJ_ID is the ID of the respective object in the scene starting with ‘0’ and corresponding to the order of objects as stored in the scene .xml file.
 
 Example output:<br>
     -16.480 -9.611 0.001 9808.5111 1.1461 1 1 24440 0 0 <br>
